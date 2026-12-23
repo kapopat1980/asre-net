@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or the results, please cite the paper (see below) and this repository."
+title: "ASRE-Net V2: code and results for a duplicate-aware evaluation on brain tumor MRI"
+type: software
+authors:
+  - family-names: Meva
+    given-names: Divyakant
+    affiliation: "Faculty of Computer Applications (FOCA), Marwadi University, Rajkot, Gujarat, India"
+license: MIT
+# TODO before release: add `repository-code`, `doi` (e.g. a Zenodo DOI) and `date-released`,
+# and a `preferred-citation` block once the paper has a venue and DOI.
